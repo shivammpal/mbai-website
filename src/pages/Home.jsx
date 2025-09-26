@@ -136,8 +136,8 @@ const Home = () => {
   ];
 
   const heroTitlePart1 = "Crafting the Future of ";
-  const heroTitlePart2 = "Digital Interaction";
-  const heroDescription = "We craft intelligent, immersive 3D websites and AI-powered experiences that redefine engagement.";
+  const heroTitlePart2 = "Diigital Interaction";
+  const heroDescription = "Wee craft intelligent, immersive 3D websites and AI-powered experiences that redeffine engagement.";
 
   const professionalText = "We specialize in transforming ideas into reality by combining advanced 3D web development, AI-driven integration, and interactive design, enabling businesses to create immersive digital platforms that captivate audiences, personalize user experiences, automate complex processes, and deliver innovative solutions that stand out in the modern digital landscape.";
 
